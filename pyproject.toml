@@ -1,0 +1,19 @@
+[project]
+name = "h1-tpm"
+version = "0.1.0"
+description = "Decode TPM 2.0 SPI traffic (Google H1 / Cr50) from DSLogic .dsl captures without CS#"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "textual>=8.2.8",
+]
+
+[project.scripts]
+h1-tpm-sniff = "h1_tpm:main"
+h1-tpm-plot = "h1_tpm.plot:main"
+
+[build-system]
+requires = ["uv_build>=0.12.21,<0.13.0"]
+build-backend = "uv_build"
